@@ -1,0 +1,12 @@
+{
+  "name": "Remix: Remix: askingGPT",
+  "description": "The ultimate full-featured ChatGPT successor. It features emotional voice synthesis, editable long-term memory, S-Pen sketching with OCR \u0026 Sketch-to-Image, simulated live-screen understanding, advanced video generation, real-world task automations, offline mode queues, study plans, gaming strategy analysis, health meal timers, and companion device sync.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
